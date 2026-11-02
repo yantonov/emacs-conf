@@ -17,16 +17,6 @@
     ("clojure" . "http://clojure.org")
     ("github" . "https://github.com")
     ("bitbucket" . "https://bitbucket.org")
-    ("hoogle" .
-     [simple-query
-      "http://www.haskell.org/hoogle/"
-      "http://www.haskell.org/hoogle/?hoogle="
-      ""])
-    ("hayoo" .
-     [simple-query
-      "http://hayoo.fh-wedel.de/"
-      "http://hayoo.fh-wedel.de/?query="
-      ""])
     ("rust" .
      [simple-query
       "https://doc.rust-lang.org/std/"
