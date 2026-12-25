@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t -*-
+
 ;;; linum+.el --- Extension of linum
 
 ;; Copyright (C) 2010 ahei

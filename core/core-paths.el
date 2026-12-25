@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t -*-
+
 (defun add-to-load-path (dir)
   "shortcut to adjust load-path"
   (add-to-list 'load-path dir))

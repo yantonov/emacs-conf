@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t -*-
+
 ;; for debug purposes
 (setq debug-on-error t)
 

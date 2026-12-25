@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t -*-
+
 (defun somep (list)
   "Checks if at least one element of list is equal to true"
   (let ((value nil))

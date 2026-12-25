@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t -*-
+
 ;; webjump
 ;; http://www.neilvandyke.org/webjump/
 ;; description articles :

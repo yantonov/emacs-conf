@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t -*-
+
 (defun yantonov/remove-elc-on-save ()
   "If you're saving an elisp file, likely the .elc is no longer valid."
   (add-hook 'after-save-hook

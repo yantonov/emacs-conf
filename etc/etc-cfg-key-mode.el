@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t -*-
+
 (defvar yantonov/cfg-key-mode-map (make-sparse-keymap))
 
 (define-minor-mode yantonov/cfg-key-mode

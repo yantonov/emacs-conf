@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t -*-
+
 ;; [ help ]
 ;; embedded sicp book
 ;;

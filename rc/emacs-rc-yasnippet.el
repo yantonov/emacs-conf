@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t -*-
+
 (require 'yasnippet)
 (add-to-list 'yas-snippet-dirs yantonov/snippets-home)
 (yas-global-mode 1)

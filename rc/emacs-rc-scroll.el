@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t -*-
+
 ;; no scroll bar
 (if (fboundp 'scroll-bar-mode)
     (set-scroll-bar-mode nil))

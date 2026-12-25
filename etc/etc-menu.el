@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t -*-
+
 (defun yantonov/menu-conf-file (key-map)
   (define-key-after key-map
     [menu-bar file file-operation-separator]

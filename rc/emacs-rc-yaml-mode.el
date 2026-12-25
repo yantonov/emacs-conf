@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t -*-
+
 (require 'yaml-mode)
 
 (defun yantonov/yaml-indent-region (from to)

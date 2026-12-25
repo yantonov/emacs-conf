@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t -*-
+
 (defun yantonov/kbd-conf-mac (key-map)
   (if (yantonov/macp)
       (progn

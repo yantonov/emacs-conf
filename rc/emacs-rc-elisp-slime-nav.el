@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t -*-
+
 (require 'elisp-slime-nav)
 
 (dolist (hook '(emacs-lisp-mode-hook ielm-mode-hook))

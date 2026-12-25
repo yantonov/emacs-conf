@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t -*-
+
 (defun yantonov/kbd-conf-help()
   "quick navigate to library, function, variable definition, use C-h prefix"
   (define-key 'help-command (kbd "C-l") 'find-library)

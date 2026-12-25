@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t -*-
+
 ;; (load-theme 'dracula t)
 
 ;; (load-theme 'moe-dark t)

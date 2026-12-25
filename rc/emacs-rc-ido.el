@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t -*-
+
 (require 'ido)
 (require 'flx-ido)
 

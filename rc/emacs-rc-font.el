@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t -*-
+
 ;; source http://ergoemacs.org/emacs/emacs_switching_fonts.html
 
 

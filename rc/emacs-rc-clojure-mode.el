@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t -*-
+
 (use-package clojure-mode
   :defer t
   :mode ("\\.boot\\'" . clojure-mode)

@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t -*-
+
 (defun filter-list (condp lst)
   "filter list by given predicate condp"
   (delq nil

@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t -*-
+
 (require 'uniquify)
 ;; directory prefix for buffer name (in case of multiple files with same name at different directories)
 (setq uniquify-buffer-name-style 'forward)

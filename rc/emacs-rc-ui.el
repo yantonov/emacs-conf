@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t -*-
+
 ;; hide splash screen
 (setq inhibit-splash-screen t)
 ;; no scratch message (message in scratch buffer)

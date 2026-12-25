@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t -*-
+
 (defvar yantonov/after-make-console-frame-hooks '()
   "Hooks to run after creating a new TTY frame")
 (defvar yantonov/after-make-window-system-frame-hooks '()
