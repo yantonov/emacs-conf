@@ -9,15 +9,11 @@ Use Git history and issues or instructions provided for the current task; this r
 
 ## Commands
 - Setup: `make setup-emacs-config`
-- Dev server: not applicable (Emacs configuration)
-- Tests: `make check` (shell syntax checks)
-- Types: not applicable
-- Lint: not configured
-- **Full verification: `make check`**
+- Verification: `make check` (shell syntax checks)
 
 ## Definition of Done
 - `make check` passes.
-- The requested setup behavior is verified for the relevant platform.
+- Requested setup behavior is verified for the relevant platform.
 - Changes are committed when requested.
 
 ## Hard constraints (MUST / MUST NOT)
