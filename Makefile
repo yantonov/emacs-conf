@@ -5,14 +5,14 @@
 help:
 	@echo "Usage: make [target]"
 	@echo ""
-	@echo "  check               - run available validation commands"
+	@echo "  check               - Full verification"
 	@echo "  install             - install Emacs links, configuration, and used modes"
 	@echo ""
 	@echo "Run 'make help-all' for the full list."
 
 help-all:
 	@echo "Public targets:"
-	@echo "  check               - run available validation commands"
+	@echo "  check               - Full verification"
 	@echo "  install             - install Emacs links, configuration, and used modes"
 	@echo "  setup-emacs-link    - prepare macOS Emacs command links"
 	@echo "  setup-emacs-config  - install Emacs configuration links"
