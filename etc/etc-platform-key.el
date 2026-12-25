@@ -1,10 +1,11 @@
 (defun yantonov/kbd-conf-mac (key-map)
   (if (yantonov/macp)
       (progn
-        (setq mac-command-modifier 'meta)
-        (setq mac-option-modifier 'super)
-        (setq mac-control-modifier 'control)
-        (setq ns-function-modifier 'hyper)
+        ;; Keep the macOS default modifier assignments.
+        ;; (setq mac-command-modifier 'meta)
+        ;; (setq mac-option-modifier 'super)
+        ;; (setq mac-control-modifier 'control)
+        ;; (setq ns-function-modifier 'hyper)
         (define-key key-map (kbd "M-_") 'undo)
         (define-key key-map (kbd "M-N") 'projectile-find-file)
         (define-key key-map (kbd "H-SPC") 'set-mark-command)
