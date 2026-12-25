@@ -12,7 +12,8 @@
   (run-hooks (if (window-system frame)
                  'yantonov/after-make-window-system-frame-hooks
                'yantonov/after-make-console-frame-hooks))
-  (yantonov/set-font 0))
+  (when (window-system frame)
+    (yantonov/set-font 0)))
 
 (add-hook 'after-make-frame-functions
           'yantonov/run-after-make-frame-hooks)
