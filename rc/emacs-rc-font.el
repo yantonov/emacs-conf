@@ -23,7 +23,7 @@ See https://www.gnu.org/software/emacs/manual/html_node/emacs/Fonts.html to get 
                )
               ((yantonov/macp)
                '(
-                 "Recursive-12" ; https://fonts.google.com/specimen/Recursive#standard-styles
+                 "Menlo-12"
                  "Monaco-12"
                  "Courier New-13"
                  ))))
@@ -31,10 +31,16 @@ See https://www.gnu.org/software/emacs/manual/html_node/emacs/Fonts.html to get 
 (defun yantonov/set-font (font-index)
   "Set font by index from predefined list."
   (interactive "p")
-  (setq fontToUse (nth font-index yantonov/my-font-list))
-  (set-frame-parameter nil 'font fontToUse)
-  (redraw-frame (selected-frame))
-  (message "Current font is: %s" fontToUse))
+  (let ((fonts (nthcdr font-index yantonov/my-font-list))
+        font-to-use)
+    (while (and fonts (not font-to-use))
+      (when (x-list-fonts (car fonts) nil (selected-frame))
+        (setq font-to-use (car fonts)))
+      (setq fonts (cdr fonts)))
+    (when font-to-use
+      (set-frame-parameter nil 'font font-to-use)
+      (redraw-frame (selected-frame))
+      (message "Current font is: %s" font-to-use))))
 
 (defun yantonov/cycle-font (font-index)
   "Change font in current frame.
