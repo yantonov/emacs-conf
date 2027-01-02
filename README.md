@@ -1,7 +1,24 @@
 # Emacs configuration
 
-Install Emacs, Git, Make, Bash, curl and [dot](https://github.com/yantonov/dot).
+This is my personal Emacs configuration, including the modes, themes and
+helper commands I use.
+
+## Table of contents
+
+- [Installation](#installation)
+  - [Prerequisites](#prerequisites)
+  - [Install the configuration](#install-the-configuration)
+
+## Installation
+
+### Prerequisites
+
+Install Emacs, Git, Make, Bash and curl. Install [dot](https://github.com/yantonov/dot)
+and make sure it is on your `PATH`.
+
 See the [platform notes](docs/setup.md) for macOS and Windows.
+
+### Install the configuration
 
 Clone the repository into `~/emacs` so that `~/.emacs` can find `init.el`.
 
