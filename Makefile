@@ -37,7 +37,7 @@ setup-emacs-config:
 install: setup-emacs-link setup-emacs-config install-modes
 
 install-modes:
-	@sh install/setup.sh
+	@cd install && sh setup.sh
 
 update-modes:
 	@sh install/update.sh all
